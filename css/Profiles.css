@@ -1,0 +1,26 @@
+.card-img-top {
+  width: 70%;
+  border-radius: 47%;
+  margin: 0 auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.card-Profile {
+  padding: 1.5em 0.5em;
+  text-align: center;
+  border-radius: 1em;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+.name {
+  margin-top: 0.6em;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+.designation {
+  /* margin-top: em; */
+  margin-top: -0.5em;
+  font-size: 1em;
+}
+.btn-primary {
+  border-radius: 2em;
+  padding: 0.5em 1.5em;
+}

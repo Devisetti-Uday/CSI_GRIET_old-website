@@ -1,0 +1,16 @@
+:root {
+  /*------Color variables------*/
+  --black_900: #000000;
+  --blue_gray_100: #cccccc;
+  --blue_gray_800: #253e67;
+  --white_a700: #ffffff;
+
+  /*------Border radius variables------*/
+  --radius-xs: 3px;
+  --radius-sm: 42px;
+  --radius-md: 50px;
+
+  /*------Spacing variables------*/
+  --space-xs: 12px;
+  --space-sm: 14px;
+}
